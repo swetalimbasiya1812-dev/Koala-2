@@ -195,7 +195,7 @@ export default function Navbar() {
       <Search className="cursor-pointer" />
       <User className="cursor-pointer" />
       <Link to="/CartModal">
-        <ShoppingCart className="cursor-pointer" />
+        <ShoppingCart className="cursor-pointer" onClick={() => setShowCart(true)} />
       </Link>
     </div>
       </div>
